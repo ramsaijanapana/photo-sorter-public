@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Official support for Photo Sorter, a local tool for sorting and reviewing RAW and JPG photo folders." />
+    <title>Photo Sorter — Support</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="./" aria-label="Photo Sorter support home"><span class="brand-mark" aria-hidden="true">PS</span><span>Photo Sorter</span></a>
+      <nav aria-label="Primary navigation"><a href="#support">Support</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav>
+    </header>
+    <main>
+      <section class="hero">
+        <p class="eyebrow">RAW + JPG workflow</p>
+        <h1>Organize a shoot before you edit.</h1>
+        <p class="lede">Photo Sorter works with folders you choose, separates supported RAW and JPG files, and helps you review, keep, skip, undo, and export selected photos.</p>
+        <div class="actions"><a class="button primary" href="#support">Get support</a><a class="button secondary" href="privacy.html">Read the privacy notice</a></div>
+      </section>
+
+      <section class="grid" aria-label="Product highlights">
+        <article><p class="number">01</p><h2>Choose a folder</h2><p>Use the system file picker to grant access only to the photo folders you select.</p></article>
+        <article><p class="number">02</p><h2>Sort locally</h2><p>Move files into RAW and JPG subfolders, or copy them into a separate destination.</p></article>
+        <article><p class="number">03</p><h2>Review and export</h2><p>Cull RAW+JPG pairs, undo decisions, view available EXIF details, and export kept files.</p></article>
+      </section>
+
+      <section id="support" class="support-card">
+        <div><p class="eyebrow">Support</p><h2>Need help?</h2><p>Open a support issue for questions, bug reports, or feature requests. Do not attach private photos, camera files, device identifiers, or other personal information.</p></div>
+        <a class="button primary" href="https://github.com/ramsaijanapana/photo-sorter-public/issues/new" rel="noreferrer">Open a support issue</a>
+      </section>
+
+      <section class="faq">
+        <p class="eyebrow">Common questions</p><h2>Quick answers</h2>
+        <details><summary>Does Photo Sorter upload my photos?</summary><p>No. The current app has no developer-operated account, analytics, advertising, or photo-upload service. Sorting and review happen on your device.</p></details>
+        <details><summary>Why can’t I sort a location in place?</summary><p>Some system file locations do not provide a usable local folder path. Choose another local folder or use a separate output folder when the app offers that option.</p></details>
+        <details><summary>What happens to duplicate names?</summary><p>Photo Sorter skips a destination file when a file with the same name already exists. Review the result summary before changing the source folder.</p></details>
+        <details><summary>Which RAW extensions are recognized?</summary><p>ARW, CR2, CR3, NEF, RAF, ORF, DNG, RW2, PEF, and SRW. JPG and JPEG are recognized as JPEG files.</p></details>
+        <details><summary>How do I remove Photo Sorter data?</summary><p>Remove the app to clear its local preferences. Any photo files, sorted folders, exports, and <code>cull_session.json</code> files you created remain in the folders you chose and can be deleted with your system file manager.</p></details>
+      </section>
+    </main>
+    <footer><p>© 2026 Devara Ventures</p><div><a href="privacy.html">Privacy Notice</a><a href="terms.html">Terms</a><a href="https://github.com/ramsaijanapana/photo-sorter-public/issues">Support Issues</a></div></footer>
+  </body>
+</html>
